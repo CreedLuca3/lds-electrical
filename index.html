@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LDS Electrical Owen Sound | Electrician in Owen Sound, ON</title>
+  <meta name="description" content="Electrician in Owen Sound, ON. panel upgrades, ev charger install, wiring & rewires, lighting & pot lights and more. Upfront pricing, fast callbacks. Call (519) 372-2290.">
+  <meta property="og:title" content="LDS Electrical Owen Sound | Owen Sound Electrician">
+  <meta property="og:description" content="Licensed Owen Sound electrician serving Grey-Bruce. panel upgrades, ev charger install, wiring & rewires, lighting & pot lights.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:url" content="https://www.ldselectrical.net/">
+  <meta property="og:image" content="https://www.ldselectrical.net/brand-assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="LDS Electrical Owen Sound">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LDS Electrical Owen Sound | Owen Sound Electrician">
+  <meta name="twitter:description" content="Licensed Owen Sound electrician serving Grey-Bruce. panel upgrades, ev charger install, wiring & rewires, lighting & pot lights.">
+  <meta name="twitter:image" content="https://www.ldselectrical.net/brand-assets/og-image.jpg">
+  <link rel="canonical" href="https://www.ldselectrical.net/">
+  <meta name="robots" content="index, follow">
+
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./favicon-512.png" type="image/png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta name="theme-color" content="#E0851B">
+
+  <link rel="preload" as="image" href="./brand-assets/hero.webp" fetchpriority="high">
+
+  <link rel="preload" as="font" type="font/woff2" href="./fonts/dmsans-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="./fonts/dmserif-400-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="./fonts/fonts.css">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      color: #1A1A1A;
+      background: #FAFAFA;
+      overflow-x: hidden;
+    }
+
+    /* Scroll animations */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Stagger children */
+    [data-animate-stagger] > * {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-animate-stagger].visible > *:nth-child(1) { transition-delay: 0ms; }
+    [data-animate-stagger].visible > *:nth-child(2) { transition-delay: 80ms; }
+    [data-animate-stagger].visible > *:nth-child(3) { transition-delay: 160ms; }
+    [data-animate-stagger].visible > *:nth-child(4) { transition-delay: 240ms; }
+    [data-animate-stagger].visible > *:nth-child(5) { transition-delay: 320ms; }
+    [data-animate-stagger].visible > *:nth-child(6) { transition-delay: 400ms; }
+    [data-animate-stagger].visible > * {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Nav transition */
+    .nav-bar {
+      transition: background-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  backdrop-filter 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-bar.scrolled {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 1px 24px rgba(27, 42, 74, 0.08);
+    }
+    .nav-bar.scrolled .nav-link { color: #1A1A1A; }
+    .nav-bar.scrolled .nav-logo { color: #1A1A1A; }
+    .nav-bar.scrolled .hamburger span { background: #1A1A1A; }
+    .nav-bar.scrolled .btn-phone {
+      border-color: #1A1A1A !important;
+      color: #1A1A1A !important;
+    }
+    .nav-bar.scrolled .btn-phone:hover {
+      background: #1A1A1A !important;
+      color: white !important;
+    }
+
+    /* Hero scroll indicator */
+    @keyframes bounce-subtle {
+      0%, 100% { transform: translateY(0) translateX(-50%); }
+      50% { transform: translateY(10px) translateX(-50%); }
+    }
+    .scroll-indicator { animation: bounce-subtle 2.5s ease-in-out infinite; }
+
+    /* Service card hover */
+    .service-card {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(27, 42, 74, 0.1), 0 4px 16px rgba(27, 42, 74, 0.06);
+    }
+
+    /* Processs connector line */
+    .process-line {
+      position: absolute;
+      top: 28px;
+      left: 50%;
+      right: -50%;
+      height: 2px;
+      background: linear-gradient(90deg, #E0851B, #E0851B66);
+    }
+
+    /* FAQ accordion */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  padding 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .faq-answer.open {
+      max-height: 800px;
+    }
+    .faq-chevron {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .faq-chevron.rotated {
+      transform: rotate(180deg);
+    }
+
+    /* Gallery */
+    .gallery-img {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .gallery-img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .lightbox.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      clip-path: circle(0% at calc(100% - 40px) 32px);
+      transition: clip-path 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .mobile-menu.open {
+      clip-path: circle(150% at calc(100% - 40px) 32px);
+    }
+
+    /* Hamburger */
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: white;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Button hover */
+    .btn-primary {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.25s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(224, 133, 27, 0.35);
+    }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-outline {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.25s ease, color 0.25s ease;
+    }
+    .btn-outline:hover {
+      background: white;
+      color: #1A1A1A;
+      transform: translateY(-2px);
+    }
+    .btn-outline:active { transform: translateY(0); }
+
+    /* Form focus */
+    .form-input {
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: #E0851B;
+      box-shadow: 0 0 0 3px rgba(212, 148, 58, 0.15);
+    }
+
+    /* Grain overlay */
+    .grain::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.03;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml, %3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 256px;
+    }
+
+    /* Smooth section padding */
+    .section-pad {
+      padding: 96px 24px;
+    }
+    @media (min-width: 768px) {
+      .section-pad { padding: 128px 48px; }
+    }
+
+    /* Selection color */
+    ::selection {
+      background: #E0851B33;
+      color: #1A1A1A;
+    }
+
+  </style>
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.ldselectrical.net/#business",
+    "name": "LDS Electrical Owen Sound",
+    "alternateName": "LEOS",
+    "description": "Licensed Owen Sound electrician. panel upgrades, ev charger install, wiring & rewires, lighting & pot lights, and more across Grey-Bruce.",
+    "url": "https://www.ldselectrical.net",
+    "logo": "https://www.ldselectrical.net/brand-assets/logo-280.webp",
+    "image": "https://www.ldselectrical.net/brand-assets/og-image.jpg",
+    "telephone": "+15193722290",
+    "email": "Ldselectrical@hotmail.com",
+    "foundingDate": "4",
+    "taxID": "",
+    "vatID": "",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "218014, Concession Rd 3",
+      "addressLocality": "Owen Sound",
+      "postalCode": "N4K 5N5",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.5675,
+      "longitude": -80.9436
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Owen Sound" },
+      { "@type": "City", "name": "Meaford" },
+      { "@type": "City", "name": "Wiarton" },
+      { "@type": "City", "name": "Hanover" },
+      { "@type": "City", "name": "Chatsworth" },
+      { "@type": "City", "name": "Chesley" },
+      { "@type": "City", "name": "Durham" },
+      { "@type": "City", "name": "Markdale" },
+      { "@type": "City", "name": "Thornbury" },
+      { "@type": "City", "name": "Port Elgin" },
+      { "@type": "City", "name": "Southampton" },
+      { "@type": "City", "name": "Kincardine" },
+      { "@type": "City", "name": "Walkerton" },
+      { "@type": "City", "name": "Tara" },
+      { "@type": "City", "name": "Shallow Lake" },
+      { "@type": "City", "name": "Flesherton" }
+    ],
+    "priceRange": "$$",
+    "currenciesAccepted": "CAD",
+    "paymentAccepted": "Cash, Debit, Credit, e-Transfer",
+    "knowsLanguage": ["en"],
+    "sameAs": [
+      "#",
+      "#"
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }],
+    "founder": { "@id": "https://www.ldselectrical.net/#lds" },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Every electrical service you need",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Panel Upgrades", "url": "https://www.ldselectrical.net/panel-upgrades", "description": "Panel Upgrades in Owen Sound and Grey-Bruce. 100A and 200A service upgrades, panel replacements, and fuse-to-breaker conversions. Safer power for a modern home.", "serviceType": "Electrical panel upgrade", "areaServed": "Grey-Bruce" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "EV Charger Install", "url": "https://www.ldselectrical.net/ev-charger", "description": "EV Charger Install in Owen Sound and Grey-Bruce. Level 2 home charger installs, sized and wired to your panel and permitted with the ESA. Charge overnight, every night.", "serviceType": "EV charger installation", "areaServed": "Grey-Bruce" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wiring & Rewires", "url": "https://www.ldselectrical.net/wiring", "description": "Wiring & Rewires in Owen Sound and Grey-Bruce. New circuits, whole-home rewires, additions, and knob-and-tube removal. Clean, code-compliant work behind the walls.", "serviceType": "Electrical wiring", "areaServed": "Grey-Bruce" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting & Pot Lights", "url": "https://www.ldselectrical.net/lighting", "description": "Lighting & Pot Lights in Owen Sound and Grey-Bruce. Pot lights, fixtures, dimmers, and outdoor lighting. Brighten a room or the whole property, tidily.", "serviceType": "Lighting installation", "areaServed": "Grey-Bruce" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Generators", "url": "https://www.ldselectrical.net/generators", "description": "Generators in Owen Sound and Grey-Bruce. Standby and portable generator hookups with automatic transfer switches. Keep the lights on when the grid goes down.", "serviceType": "Generator installation", "areaServed": "Grey-Bruce" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Schema.org Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://www.ldselectrical.net/#lds",
+    "name": "LDS Electrical Owen Sound",
+    "jobTitle": "Electrician",
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Licensed & Insured",
+      "name": "Licensed Electrician (Ontario)"
+    },
+    "worksFor": { "@id": "https://www.ldselectrical.net/#business" },
+    "knowsAbout": ["Panel Upgrades", "EV Charger Install", "Wiring & Rewires", "Lighting & Pot Lights", "Generators"]
+  }
+  </script>
+
+  <!-- Schema.org WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.ldselectrical.net/#website",
+    "url": "https://www.ldselectrical.net/",
+    "name": "LDS Electrical Owen Sound",
+    "inLanguage": "en-CA",
+    "publisher": { "@id": "https://www.ldselectrical.net/#business" },
+    "dateModified": "2026-04-18"
+  }
+  </script>
+
+  <!-- Schema.org FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What areas do you cover?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We serve Owen Sound and the surrounding Grey-Bruce area, including Meaford, Wiarton, Hanover, Chatsworth, Chesley. Not sure if you're in range? Call (519) 372-2290 and we'll tell you straight." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are quotes free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We give you a clear, upfront quote before any work starts — no obligation. Call (519) 372-2290 or book online." }
+      },
+      {
+        "@type": "Question",
+        "name": "What jobs do you take?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Everything a local electrician should: panel upgrades, ev charger install, wiring & rewires, lighting & pot lights, generators, and more. If we're not the right fit, we'll point you to someone who is." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you licensed and insured?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We're a licensed and insured Ontario contractor. Happy to confirm details before a larger job — just ask." }
+      },
+      {
+        "@type": "Question",
+        "name": "What does it cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Depends on the job. We use upfront pricing: we look at it, quote it in writing, and that's what you pay. No hourly creep." }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast can you come out?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We move quickly. Call (519) 372-2290 and we'll give you a real timeframe based on the day — emergencies get priority." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you guarantee your work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We stand behind our workmanship. If something isn't right, we come back and make it right." }
+      }
+    ]
+  }
+  </script>
+
+<style>.nav-logo{color:#fff;}.nav-bar.scrolled .nav-logo{color:#1A1A1A;}</style></head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- NAVIGATION                                    -->
+  <!-- ============================================ -->
+  <nav class="nav-bar fixed top-0 left-0 w-full z-50 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="#" class="nav-logo flex items-center">
+        <span style="font-family:'DM Serif Display',serif;font-size:1.6rem;font-weight:700;line-height:1;color:inherit;white-space:nowrap;">LDS Electrical</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="#om-os" class="nav-link text-white/80 text-sm font-medium tracking-wide uppercase hover:text-white transition-colors duration-200">About</a>
+        <div class="nav-dropdown relative">
+          <a href="#ydelser" class="nav-link inline-flex items-center gap-1 text-white/80 text-sm font-medium tracking-wide uppercase hover:text-white transition-colors duration-200">
+            Services
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-panel absolute top-full left-1/2 pt-4 w-60">
+            <div class="bg-white rounded-xl shadow-2xl border border-gray-100 py-2 overflow-hidden">
+              <a href="./#ydelser" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">All services</a>
+              <div class="border-t border-gray-100 my-1"></div>
+              <a href="./panel-upgrades.html" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">Panel Upgrades</a>
+              <a href="./ev-charger.html" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">EV Charger Install</a>
+              <a href="./wiring.html" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">Wiring & Rewires</a>
+              <a href="./lighting.html" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">Lighting & Pot Lights</a>
+              <a href="./generators.html" class="block px-5 py-3 text-sm font-medium tracking-wide uppercase text-ink hover:bg-cream transition-colors duration-200">Generators</a>
+            </div>
+          </div>
+        </div>
+        <a href="#proces" class="nav-link text-white/80 text-sm font-medium tracking-wide uppercase hover:text-white transition-colors duration-200">Process</a>
+        <a href="#galleri" class="nav-link text-white/80 text-sm font-medium tracking-wide uppercase hover:text-white transition-colors duration-200">Work</a>
+        <a href="#faq" class="nav-link text-white/80 text-sm font-medium tracking-wide uppercase hover:text-white transition-colors duration-200">FAQ</a>
+        <div class="flex items-center gap-2">
+          <a href="#" data-quote-trigger class="btn-primary inline-block bg-brand text-white font-bold text-sm px-8 py-4 rounded-lg tracking-wide uppercase">Get a quote</a>
+          <a href="tel:+15193722290" class="btn-phone btn-outline inline-flex items-center gap-1.5 border-2 border-white/30 text-white font-bold text-sm px-8 py-4 rounded-lg tracking-wide uppercase">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>(519) 372-2290</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger lg:hidden flex flex-col justify-center items-center gap-[5px] w-10 h-10 relative z-[60]" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu fixed inset-0 z-[55] bg-dark flex flex-col items-center justify-center gap-8">
+    <a href="#om-os" class="mobile-nav-link text-white text-2xl font-display">About</a>
+    <a href="#ydelser" class="mobile-nav-link text-white text-2xl font-display">Services</a>
+    <a href="./panel-upgrades.html" class="mobile-nav-link text-white/70 text-lg font-display">Panel Upgrades</a>
+    <a href="./ev-charger.html" class="mobile-nav-link text-white/70 text-lg font-display">EV Charger Install</a>
+    <a href="./wiring.html" class="mobile-nav-link text-white/70 text-lg font-display">Wiring & Rewires</a>
+    <a href="./lighting.html" class="mobile-nav-link text-white/70 text-lg font-display">Lighting & Pot Lights</a>
+    <a href="./generators.html" class="mobile-nav-link text-white/70 text-lg font-display">Generators</a>
+    <a href="#proces" class="mobile-nav-link text-white text-2xl font-display">Process</a>
+    <a href="#galleri" class="mobile-nav-link text-white text-2xl font-display">Work</a>
+    <a href="#faq" class="mobile-nav-link text-white text-2xl font-display">FAQ</a>
+    <a href="#" data-quote-trigger class="btn-primary mt-4 inline-block bg-brand text-white font-bold text-sm px-8 py-4 rounded-lg tracking-wide uppercase">Get a quote</a>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- HERO                                          -->
+  <!-- ============================================ -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center grain overflow-hidden pt-28 pb-20 lg:pt-0 lg:pb-0">
+    <!-- Background -->
+    <div class="absolute inset-0">
+      <img src="brand-assets/hero.webp" alt="LDS Electrical Owen Sound electrician at work in Owen Sound" width="1170" height="1560" class="w-full h-full object-cover" fetchpriority="high">
+      <div class="absolute inset-0 bg-gradient-to-b from-dark/70 via-dark/50 to-dark/80"></div>
+    </div>
+
+    <!-- Content: two-column layout -->
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+      <!-- Left: headline + text -->
+      <div class="text-left" style="align-self: flex-start">
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-6" data-animate>Electrician in Owen Sound, ON</p>
+        <h1 class="font-display text-white text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.1] mb-6" style="text-shadow: 0 2px 20px rgba(0,0,0,0.5)" data-animate>
+          LDS Electrical Owen Sound
+        </h1>
+        <p class="text-white/80 text-lg md:text-xl max-w-lg mb-10 leading-relaxed" style="text-shadow: 0 2px 12px rgba(0,0,0,0.6)" data-animate>
+          LDS Electrical Owen Sound keeps the power on for homes and businesses across Owen Sound and Grey-Bruce. Fast callbacks, upfront pricing, and clean work you can count on.
+        </p>
+        <div class="flex items-start" data-animate>
+          <a href="#galleri" class="btn-outline border-2 border-white/30 text-white font-bold text-sm px-8 py-4 rounded-lg tracking-wide uppercase">
+            See our work
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: lead capture form (GHL embed), wrapped so form_embed.js hijacks this div, not the grid container. -->
+      <div class="w-full" style="min-height: 560px; align-self: flex-start">
+        <iframe
+            src="https://api.leadconnectorhq.com/widget/form/K80QNwojDYvifkhXMuyM"
+            style="width:100%;height:100%;border:none;border-radius:8px;display:block"
+            id="inline-K80QNwojDYvifkhXMuyM"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Get a quote"
+            data-height="692"
+            data-layout-iframe-id="inline-K80QNwojDYvifkhXMuyM"
+            data-form-id="K80QNwojDYvifkhXMuyM"
+            title="Get a quote">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator absolute bottom-8 left-1/2 pointer-events-none">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="opacity-40">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TRUST BADGE STRIP                             -->
+  <!-- ============================================ -->
+  <section class="bg-white border-b border-gray-100 py-6 md:py-8">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-10">
+        <div class="flex items-center gap-3 justify-center md:justify-start">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <div>
+            <p class="font-medium text-ink text-sm leading-tight">Licensed & Insured</p>
+            <p class="text-muted text-xs leading-tight">Ontario</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 justify-center md:justify-start">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <div>
+            <p class="font-medium text-ink text-sm leading-tight">Local</p>
+            <p class="text-muted text-xs leading-tight hidden sm:block">Owen Sound based</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 justify-center md:justify-start">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <div>
+            <p class="font-medium text-ink text-sm leading-tight">Upfront Pricing</p>
+            <p class="text-muted text-xs leading-tight">before we start</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 justify-center md:justify-start">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <div>
+            <p class="font-medium text-ink text-sm leading-tight">Workmanship</p>
+            <p class="text-muted text-xs leading-tight">we stand behind it</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ABOUT                                         -->
+  <!-- ============================================ -->
+  <section id="om-os" class="section-pad bg-cream">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 items-start">
+        <!-- Image -->
+        <div class="relative" data-animate>
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl shadow-dark/10">
+            <img src="brand-assets/1e05d24e-f775-48b4-bba4-c335fcf42cc0.jpg" alt="LDS Electrical Owen Sound team on a job in Owen Sound" width="1170" height="1560" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div data-animate>
+          <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">About</p>
+          <h2 class="font-display text-ink text-4xl md:text-5xl leading-[1.15] mb-6">
+            Your local Owen Sound<br>electrician
+          </h2>
+          <p class="text-muted text-lg leading-relaxed mb-6">
+            LDS Electrical Owen Sound is a Owen Sound-based electrician serving homes and businesses across Grey-Bruce.
+          </p>
+          <p class="text-muted text-lg leading-relaxed mb-6">
+            We handle the everyday jobs and the big ones — always with upfront pricing and a tidy site when we're done.
+          </p>
+          <p class="text-muted text-lg leading-relaxed mb-6">
+            When you call, you reach a real local person, not a call centre. We show up when we say we will and explain what we're doing and why.
+          </p>
+          <p class="text-muted text-lg leading-relaxed mb-10">
+            Our reputation is built on straight answers and work that lasts. That's what keeps our neighbours calling us back.
+          </p>
+
+          <!-- Stats -->
+          <div class="flex gap-12">
+            <div>
+              <p class="font-display text-ink text-3xl">5.0★</p>
+              <p class="text-muted text-sm mt-1">Google rating</p>
+            </div>
+            <div>
+              <p class="font-display text-ink text-3xl">4</p>
+              <p class="text-muted text-sm mt-1">Licensed & Insured</p>
+            </div>
+            <div>
+              <p class="font-display text-ink text-3xl">100%</p>
+              <p class="text-muted text-sm mt-1">Upfront Pricing before we start</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICES                                      -->
+  <!-- ============================================ -->
+  <section id="ydelser" class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">Services</p>
+        <h2 class="font-display text-ink text-4xl md:text-5xl leading-[1.15]">
+          Every electrical service you need
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" data-animate-stagger>
+        <!-- Card 1: Panel Upgrades -->
+        <a href="./panel-upgrades.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">Panel Upgrades</h3>
+          <p class="text-muted leading-relaxed">100A and 200A service upgrades, panel replacements, and fuse-to-breaker conversions. Safer power for a modern home.</p>
+        </a>
+
+        <!-- Card 2: EV Charger Install -->
+        <a href="./ev-charger.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">EV Charger Install</h3>
+          <p class="text-muted leading-relaxed">Level 2 home charger installs, sized and wired to your panel and permitted with the ESA. Charge overnight, every night.</p>
+        </a>
+
+        <!-- Card 3: Generators -->
+        <a href="./generators.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="1"></rect>
+              <line x1="12" y1="3" x2="12" y2="21"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">Generators</h3>
+          <p class="text-muted leading-relaxed">New circuits, whole-home rewires, additions, and knob-and-tube removal. Clean, code-compliant work behind the walls.</p>
+        </a>
+
+        <!-- Card 4: Troubleshooting -->
+        <a href="./generators.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18"></path>
+              <line x1="2" y1="22" x2="22" y2="22"></line>
+              <circle cx="15" cy="12" r="1"></circle>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">Troubleshooting</h3>
+          <p class="text-muted leading-relaxed">Pot lights, fixtures, dimmers, and outdoor lighting. Brighten a room or the whole property, tidily.</p>
+        </a>
+
+        <!-- Card 5: Terrasser -->
+        <a href="./lighting.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 20h20"></path>
+              <path d="M5 20V8l7-5 7 5v12"></path>
+              <path d="M2 20l3-12"></path>
+              <path d="M22 20l-3-12"></path>
+              <rect x="9" y="13" width="6" height="7"></rect>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">Lighting & Pot Lights</h3>
+          <p class="text-muted leading-relaxed">Standby and portable generator hookups with automatic transfer switches. Keep the lights on when the grid goes down.</p>
+        </a>
+
+        <!-- Card 6: Wiring & Rewires -->
+        <a href="./wiring.html" class="service-card bg-cream rounded-2xl p-8 block hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 rounded-xl bg-brand/10 flex items-center justify-center mb-6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0851B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12l9-8 9 8"></path>
+              <path d="M6 12v9h12v-9"></path>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="font-display text-ink text-xl mb-3">Wiring & Rewires</h3>
+          <p class="text-muted leading-relaxed">Flickering lights, dead outlets, tripping breakers. We find the fault and fix the cause, not just the symptom.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PROCESS                                       -->
+  <!-- ============================================ -->
+  <section id="proces" class="section-pad bg-cream">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">How we work</p>
+        <h2 class="font-display text-ink text-4xl md:text-5xl leading-[1.15]">
+          From your first call to<br>a job done right
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4 relative" data-animate-stagger>
+        <!-- Connector line (desktop only) -->
+        <div class="hidden lg:block absolute top-[20px] left-[12.5%] right-[12.5%] h-[1px] bg-gradient-to-r from-amber/20 via-amber/40 to-amber/20"></div>
+
+        <!-- Step 1 -->
+        <div class="relative text-center">
+          <div class="w-10 h-10 rounded-full bg-brand text-white font-body text-sm font-bold flex items-center justify-center mx-auto mb-6 relative z-10 shadow-md shadow-brand/20">1</div>
+          <h3 class="font-display text-ink text-lg mb-2">You call or book</h3>
+          <p class="text-muted text-sm leading-relaxed">Call (519) 372-2290 or book online. We figure out what's going on and when to be there.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative text-center">
+          <div class="w-10 h-10 rounded-full bg-brand text-white font-body text-sm font-bold flex items-center justify-center mx-auto mb-6 relative z-10 shadow-md shadow-brand/20">2</div>
+          <h3 class="font-display text-ink text-lg mb-2">We show up</h3>
+          <p class="text-muted text-sm leading-relaxed">A local pro arrives on time, diagnoses the issue, and gives you an upfront quote before any work.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative text-center">
+          <div class="w-10 h-10 rounded-full bg-brand text-white font-body text-sm font-bold flex items-center justify-center mx-auto mb-6 relative z-10 shadow-md shadow-brand/20">3</div>
+          <h3 class="font-display text-ink text-lg mb-2">We do the work</h3>
+          <p class="text-muted text-sm leading-relaxed">Clean, code-compliant work with no mystery charges. You see exactly what's being done.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative text-center">
+          <div class="w-10 h-10 rounded-full bg-brand text-white font-body text-sm font-bold flex items-center justify-center mx-auto mb-6 relative z-10 shadow-md shadow-brand/20">4</div>
+          <h3 class="font-display text-ink text-lg mb-2">We check it with you</h3>
+          <p class="text-muted text-sm leading-relaxed">Before we leave, we test everything with you watching and make sure you're happy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CTA BANNER                                    -->
+  <!-- ============================================ -->
+  <section class="relative py-24 px-6 bg-dark grain overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 right-0 w-96 h-96 rounded-full bg-brand blur-[128px]"></div>
+      <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-brand blur-[96px]"></div>
+    </div>
+    <div class="relative z-10 max-w-3xl mx-auto text-center" data-animate>
+      <h2 class="font-display text-white text-3xl md:text-5xl leading-[1.15] mb-6">
+        Got a electrical problem?<br>We'll handle it.
+      </h2>
+      <p class="text-white/60 text-lg mb-10">Quotes are free. Call (519) 372-2290 or book online and a local electrician will get right back to you.</p>
+      <a href="#" data-quote-trigger class="btn-primary inline-block bg-brand text-white font-bold text-sm px-8 py-4 rounded-lg tracking-wide uppercase">
+        Call us now
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- GALLERY                                       -->
+  <!-- ============================================ -->
+  <section id="galleri" class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">Work</p>
+        <h2 class="font-display text-ink text-4xl md:text-5xl leading-[1.15]">
+          Recent jobs around Owen Sound
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3" data-animate>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/1e05d24e-f775-48b4-bba4-c335fcf42cc0.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/1816f29f-0ed6-491c-87cd-0a6188540f18.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/6f40d18b-d7c9-4c3c-8a54-b2d03f47461c.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/e3540e3a-a9cd-463d-9bc7-7e3cbbac31c9.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/e4f7baec-4f93-4138-a39c-d81a834b208a.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-[4/3] rounded-xl overflow-hidden cursor-pointer">
+          <img src="brand-assets/9cc4d92e-2366-4be6-ad93-32190a3539fe.jpg" alt="LDS Electrical Owen Sound electrician job in Owen Sound, Grey-Bruce" width="1170" height="1560" loading="lazy" decoding="async" class="gallery-img w-full h-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox fixed inset-0 z-[100] bg-black/90 flex items-center justify-center p-4">
+    <button class="lightbox-close absolute top-6 right-6 text-white/60 hover:text-white transition-colors" aria-label="Close">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lightbox-prev absolute left-4 md:left-8 text-white/60 hover:text-white transition-colors" aria-label="Previous">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="lightbox-next absolute right-4 md:right-8 text-white/60 hover:text-white transition-colors" aria-label="Next">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <img class="lightbox-img max-w-full max-h-[85vh] rounded-lg object-contain" src="" alt="">
+  </div>
+
+  <!-- ============================================ -->
+  <!-- ANMELDELSER                                   -->
+  <!-- ============================================ -->
+  <section id="anmeldelser" class="section-pad bg-dark relative grain overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-brand blur-[200px]"></div>
+    </div>
+    <div class="max-w-6xl mx-auto relative z-10">
+      <div class="text-center mb-12" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">Reviews</p>
+        <h2 class="font-display text-white text-4xl md:text-5xl leading-[1.15]">
+          What our customers say
+        </h2>
+      </div>
+
+      <div data-animate>
+        <script type="text/javascript" src="https://reputationhub.site/reputation/assets/review-widget.js"></script>
+        <iframe class="lc_reviews_widget" src="https://reputationhub.site/reputation/widgets/review_widget/" frameborder="0" scrolling="no" style="min-width: 100%; width: 100%;"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FAQ                                           -->
+  <!-- ============================================ -->
+  <section id="faq" class="section-pad bg-cream">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-16" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">Frequently asked questions</p>
+        <h2 class="font-display text-ink text-4xl md:text-5xl leading-[1.15]">
+          The things people actually ask
+        </h2>
+      </div>
+
+      <div class="space-y-3" data-animate>
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">What areas do you cover?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">We serve Owen Sound and the surrounding Grey-Bruce area, including Meaford, Wiarton, Hanover, Chatsworth, Chesley. Not sure if you're in range? Call (519) 372-2290 and we'll tell you straight.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">Are quotes free?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">Yes. We give you a clear, upfront quote before any work starts — no obligation. Call (519) 372-2290 or book online.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">What jobs do you take?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">Everything a local electrician should: panel upgrades, ev charger install, wiring & rewires, lighting & pot lights, generators, and more. If we're not the right fit, we'll point you to someone who is.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">Are you licensed and insured?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">Yes. We're a licensed and insured Ontario contractor. Happy to confirm details before a larger job — just ask.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">What does it cost?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">Depends on the job. We use upfront pricing: we look at it, quote it in writing, and that's what you pay. No hourly creep.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 7 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">How fast can you come out?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">We move quickly. Call (519) 372-2290 and we'll give you a real timeframe based on the day — emergencies get priority.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 8 -->
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-medium text-ink text-lg pr-4">Do you guarantee your work?</span>
+            <svg class="faq-chevron w-5 h-5 text-muted flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="text-muted leading-relaxed pb-5">We stand behind our workmanship. If something isn't right, we come back and make it right.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICE AREAS                                 -->
+  <!-- ============================================ -->
+  <section id="omraader" class="py-20 px-6 bg-dark relative grain overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-brand blur-[200px]"></div>
+    </div>
+    <div class="relative z-10 max-w-4xl mx-auto">
+      <div class="text-center mb-12" data-animate>
+        <p class="text-brand font-medium text-sm tracking-[0.2em] uppercase mb-4">Service Area</p>
+        <h2 class="font-display text-white text-4xl md:text-5xl leading-[1.15]">
+          All of Grey-Bruce, and a little beyond for bigger jobs
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4" data-animate>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Meaford</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Owen Sound</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Southampton</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Kincardine</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Hanover</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Chatsworth</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Chesley</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Wiarton</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Port Elgin</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Thornbury</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Markdale</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Durham</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Walkerton</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Tara</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Shallow Lake</span>
+        </div>
+        <div class="bg-white/[0.06] border border-white/10 rounded-lg px-5 py-3 text-center">
+          <span class="text-white font-medium text-sm">Flesherton</span>
+        </div>
+      </div>
+
+      <p class="text-white/40 text-sm text-center mt-8 mb-12">Outside the area? Call (519) 372-2290 — we still might be your crew.</p>
+
+      <!-- Interactive coverage map (native Google pin, stays locked through pan/zoom) -->
+      <div class="relative rounded-xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10" data-animate>
+        <iframe
+          src="https://www.google.com/maps?q=44.5675,-80.9436&z=10&output=embed&hl=en"
+          width="100%"
+          height="400"
+          style="border:0; display:block; filter: saturate(0.8) contrast(1.05);"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="LDS Electrical Owen Sound - Service Area in Grey-Bruce">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                        -->
+  <!-- ============================================ -->
+  <footer class="bg-dark text-white/70 pt-20 pb-8 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <!-- Col 1: Brand -->
+        <div class="lg:col-span-1">
+          <span style="font-family:'DM Serif Display',serif;font-size:1.6rem;font-weight:700;line-height:1;color:inherit;white-space:nowrap;">LDS Electrical</span>
+          <p class="text-sm leading-relaxed mb-6 mt-2">Licensed Owen Sound electrician.<br>Serving all of Grey-Bruce.<br>Upfront pricing, no surprises.</p>
+          <!-- Social -->
+          <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm hover:text-brand transition-colors">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+            @lds-electrical-owen-sound
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm hover:text-brand transition-colors mt-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+            LDS Electrical Owen Sound
+          </a>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div>
+          <p class="font-medium text-white text-sm uppercase tracking-wider mb-4">Navigation</p>
+          <ul class="space-y-3 text-sm">
+            <li><a href="./#om-os" class="hover:text-brand transition-colors">About</a></li>
+            <li><a href="./#ydelser" class="hover:text-brand transition-colors">Services</a></li>
+            <li><a href="./#proces" class="hover:text-brand transition-colors">Process</a></li>
+            <li><a href="./#galleri" class="hover:text-brand transition-colors">Work</a></li>
+            <li><a href="./#faq" class="hover:text-brand transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div>
+          <p class="font-medium text-white text-sm uppercase tracking-wider mb-4">Services</p>
+          <ul class="space-y-3 text-sm">
+            <li><a href="./panel-upgrades.html" class="hover:text-brand transition-colors">Panel Upgrades</a></li>
+            <li><a href="./ev-charger.html" class="hover:text-brand transition-colors">EV Charger Install</a></li>
+            <li><a href="./generators.html" class="hover:text-brand transition-colors">Generators</a></li>
+            <li><a href="./lighting.html" class="hover:text-brand transition-colors">Lighting & Pot Lights</a></li>
+            <li><a href="./wiring.html" class="hover:text-brand transition-colors">Wiring & Rewires</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact -->
+        <div>
+          <p class="font-medium text-white text-sm uppercase tracking-wider mb-4">Contact</p>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="tel:+15193722290" class="hover:text-brand transition-colors">(519) 372-2290</a>
+            </li>
+            <li><a href="mailto:Ldselectrical@hotmail.com" class="hover:text-brand transition-colors">Ldselectrical@hotmail.com</a></li>
+            <li>218014, Concession Rd 3<br>N4K 5N5 Owen Sound</li>
+            <li>Local: </li>
+            <li class="pt-2 border-t border-white/10 mt-3">Mon–Fri 8am–5pm<br>Emergency service available</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Legal links -->
+      <div class="border-t border-white/10 pt-8 pb-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs">
+        <a href="./privacy.html" class="text-white/60 hover:text-brand transition-colors">Privacy Policy</a>
+        <a href="./terms.html" class="text-white/60 hover:text-brand transition-colors">Terms of Service</a>
+        <a href="./cookie-policy.html" class="text-white/60 hover:text-brand transition-colors">Cookie Policy</a>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
+        <p>&copy; 2026 LDS Electrical Owen Sound. All rights reserved.</p>
+        <p>Website by <a href="https://loopiai.com" target="_blank" rel="noopener noreferrer" class="text-brand/60 hover:text-brand transition-colors">Loopi AI</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- JAVASCRIPT                                    -->
+  <!-- ============================================ -->
+  <script>
+    // ---- Scroll-triggered nav ----
+    const nav = document.querySelector('.nav-bar');
+
+    const toggleNavScrolled = () => {
+      nav.classList.toggle('scrolled', window.scrollY > 0);
+    };
+    window.addEventListener('scroll', toggleNavScrolled, { passive: true });
+    toggleNavScrolled();
+
+    // ---- Mobile menu ----
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        mobileMenu.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ---- Smooth scroll with nav offset ----
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        const id = anchor.getAttribute('href');
+        if (id === '#') return;
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        const offset = 80;
+        const y = el.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      });
+    });
+
+    // ---- Scroll animations ----
+    const animateObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          animateObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('[data-animate], [data-animate-stagger]').forEach(el => {
+      animateObserver.observe(el);
+    });
+
+    // ---- FAQ accordion ----
+    document.querySelectorAll('.faq-toggle').forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const item = toggle.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const chevron = item.querySelector('.faq-chevron');
+        const isOpen = answer.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+        document.querySelectorAll('.faq-chevron').forEach(c => c.classList.remove('rotated'));
+
+        // Open clicked (if was closed)
+        if (!isOpen) {
+          answer.classList.add('open');
+          chevron.classList.add('rotated');
+        }
+      });
+    });
+
+    // ---- Lightbox ----
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImg = document.querySelector('.lightbox-img');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    let currentIndex = 0;
+
+    const images = Array.from(galleryItems).map(item => item.querySelector('img').src);
+
+    function openLightbox(index) {
+      currentIndex = index;
+      lightboxImg.src = images[currentIndex];
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    galleryItems.forEach((item, i) => {
+      item.addEventListener('click', () => openLightbox(i));
+    });
+
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    document.querySelector('.lightbox-prev').addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + images.length) % images.length;
+      lightboxImg.src = images[currentIndex];
+    });
+    document.querySelector('.lightbox-next').addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % images.length;
+      lightboxImg.src = images[currentIndex];
+    });
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') { currentIndex = (currentIndex - 1 + images.length) % images.length; lightboxImg.src = images[currentIndex]; }
+      if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % images.length; lightboxImg.src = images[currentIndex]; }
+    });
+
+  </script>
+
+  <!-- Cookie consent banner styling -->
+  <style>
+    .cookie-banner {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .cookie-banner.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+  <!-- Cookie consent banner (must be in DOM before the init script below) -->
+  <div id="cookie-banner" class="cookie-banner hidden fixed bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-[90] bg-white rounded-xl shadow-2xl border border-gray-200 p-6">
+    <h3 class="font-display text-ink text-lg mb-2">We use cookies</h3>
+    <p class="text-muted text-sm leading-relaxed mb-4">
+      We use cookies to improve your experience and analyze site traffic. Learn more in our <a href="./cookie-policy.html" class="text-brand underline hover:text-brand/80 transition-colors">cookie policy</a>.
+    </p>
+    <div class="flex gap-2">
+      <button id="cookie-accept" class="flex-1 bg-brand text-white font-bold text-xs px-4 py-3 rounded-lg tracking-wide uppercase hover:bg-brand/90 transition-colors">Accept</button>
+      <button id="cookie-decline" class="flex-1 border border-gray-300 text-ink font-bold text-xs px-4 py-3 rounded-lg tracking-wide uppercase hover:bg-gray-50 transition-colors">Decline</button>
+    </div>
+  </div>
+
+  <script>
+    // ---- Cookie consent ----
+    const cookieBanner = document.getElementById('cookie-banner');
+    const COOKIE_KEY = 'lds-electrical-owen-sound_cookie_consent';
+
+    function getCookieConsent() {
+      try { return JSON.parse(localStorage.getItem(COOKIE_KEY)); } catch { return null; }
+    }
+
+    function setCookieConsent(choice) {
+      const data = { choice, timestamp: new Date().toISOString() };
+      localStorage.setItem(COOKIE_KEY, JSON.stringify(data));
+      if (choice === 'accepted') loadAnalytics();
+    }
+
+    function loadAnalytics() {
+      // Placeholder for Google Analytics - add gtag script here when ready
+      // Example:
+      // const s = document.createElement('script');
+      // s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX';
+      // s.async = true;
+      // document.head.appendChild(s);
+    }
+
+    if (!getCookieConsent()) {
+      cookieBanner.classList.remove('hidden');
+      requestAnimationFrame(() => cookieBanner.classList.add('visible'));
+    } else if (getCookieConsent()?.choice === 'accepted') {
+      loadAnalytics();
+    }
+
+    document.getElementById('cookie-accept').addEventListener('click', () => {
+      setCookieConsent('accepted');
+      cookieBanner.classList.remove('visible');
+      setTimeout(() => { cookieBanner.classList.add('hidden'); window.stickyCtaUpdate?.(); }, 300);
+    });
+
+    document.getElementById('cookie-decline').addEventListener('click', () => {
+      setCookieConsent('declined');
+      cookieBanner.classList.remove('visible');
+      setTimeout(() => { cookieBanner.classList.add('hidden'); window.stickyCtaUpdate?.(); }, 300);
+    });
+  </script>
+
+  <!-- Sticky floating CTA -->
+  <a href="https://api.leadconnectorhq.com/widget/booking/K80QNwojDYvifkhXMuyM" target="_blank" rel="noopener" id="sticky-cta" style="position:fixed;right:20px;bottom:20px;z-index:95;background:#E0851B;color:#fff;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:0.95rem;letter-spacing:0.01em;padding:14px 24px;border-radius:9999px;box-shadow:0 10px 30px rgba(0,0,0,0.30);text-decoration:none;display:inline-flex;align-items:center;gap:8px;"><span style="font-size:1.05rem;line-height:1">&#9889;</span>Get a free quote</a>
+
+  <!-- Quote popup modal (GHL form) -->
+  <style>
+    #quote-modal {
+      transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                  visibility 0.25s;
+    }
+    #quote-modal.is-closed {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    /* Override form_embed.js inline visibility:visible on the modal iframe when modal is closed.
+       Without this, the hidden iframe stays hit-testable and steals clicks from the hero form. */
+    #quote-modal.is-closed iframe,
+    #quote-modal.is-closed .ep-wrapper,
+    #quote-modal.is-closed .ep-iFrameContainer {
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+    #quote-modal:not(.is-closed) { opacity: 1; visibility: visible; }
+    #quote-modal .quote-modal-inner {
+      transform: translateY(20px) scale(0.98);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #quote-modal:not(.is-closed) .quote-modal-inner { transform: translateY(0) scale(1); }
+  </style>
+  <div id="quote-modal" class="is-closed fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="quote-modal-inner relative bg-white rounded-2xl shadow-2xl w-full max-w-[576px] max-h-[92vh] overflow-y-auto">
+      <button id="quote-modal-close" class="absolute top-3 right-3 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/95 hover:bg-white text-ink shadow-md transition-colors" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <iframe
+          src="https://api.leadconnectorhq.com/widget/form/K80QNwojDYvifkhXMuyM"
+          style="width:100%;height:100%;border:none;border-radius:8px"
+          id="modal-K80QNwojDYvifkhXMuyM"
+          data-layout="{'id':'INLINE'}"
+          data-trigger-type="alwaysShow"
+          data-trigger-value=""
+          data-activation-type="alwaysActivated"
+          data-activation-value=""
+          data-deactivation-type="neverDeactivate"
+          data-deactivation-value=""
+          data-form-name="Get a quote"
+          data-height="692"
+          data-layout-iframe-id="modal-K80QNwojDYvifkhXMuyM"
+          data-form-id="K80QNwojDYvifkhXMuyM"
+          title="Get a quote">
+      </iframe>
+    </div>
+  </div>
+
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+  <script>
+    // ---- Quote popup trigger ----
+    const quoteModal = document.getElementById('quote-modal');
+    const quoteModalClose = document.getElementById('quote-modal-close');
+
+    function openQuoteModal() {
+      const mm = document.querySelector('.mobile-menu');
+      const hb = document.querySelector('.hamburger');
+      if (mm && mm.classList.contains('open')) {
+        mm.classList.remove('open');
+        if (hb) hb.classList.remove('active');
+      }
+      quoteModal.classList.remove('is-closed');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeQuoteModal() {
+      quoteModal.classList.add('is-closed');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-quote-trigger]');
+      if (trigger) { e.preventDefault(); openQuoteModal(); }
+    });
+
+    // ---- Sticky CTA visibility (show after hero scrolls past, hide while cookie banner up) ----
+    const stickyCta = document.getElementById('sticky-cta');
+    const heroSection = document.getElementById('hero');
+    if (stickyCta && heroSection) {
+      const toggleSticky = () => {
+        const heroBottom = heroSection.getBoundingClientRect().bottom;
+        const cookieVisible = document.getElementById('cookie-banner')?.classList.contains('visible');
+        if (heroBottom < 80 && !cookieVisible) stickyCta.classList.add('visible');
+        else stickyCta.classList.remove('visible');
+      };
+      window.addEventListener('scroll', toggleSticky, { passive: true });
+      window.stickyCtaUpdate = toggleSticky;
+      toggleSticky();
+    }
+    quoteModalClose.addEventListener('click', closeQuoteModal);
+    quoteModal.addEventListener('click', (e) => { if (e.target === quoteModal) closeQuoteModal(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !quoteModal.classList.contains('is-closed')) closeQuoteModal();
+    });
+  </script>
+
+
+<script src="https://beta.leadconnectorhq.com/loader.js" data-resources-url="https://beta.leadconnectorhq.com/chat-widget/loader.js" data-widget-id=""></script>
+</body>
+</html>
